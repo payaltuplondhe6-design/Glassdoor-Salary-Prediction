@@ -1,3 +1,5 @@
+Glassdoor Job Salary Prediction | Machine Learning | Ridge Regression | Python | Streamlit
+
 🚀 Live Demo
 
 Click here to try the Glassdoor Salary Prediction App
