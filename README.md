@@ -4,6 +4,8 @@ Glassdoor Job Salary Prediction | Machine Learning | Ridge Regression | Python |
 
 Click here to try the live application
 
+🔗 Live App: https://glassdoor-salary-prediction-t9h2dvirfibfxb8kqebb8s.streamlit.app
+
 📌 Project Overview
 
 This project focuses on predicting estimated annual salaries for data-related job roles using Glassdoor job listing data.
@@ -81,4 +83,4 @@ This is an educational machine learning project. Predictions are estimates based
 
 Payal Bhaskar Tuplondhe
 
-GitHub
+GitHub Profile
